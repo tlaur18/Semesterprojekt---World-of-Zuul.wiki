@@ -3,7 +3,7 @@
 * Jarvis
 
 #### Tidspunkt:
-* 10:00 - 12:00
+* 10:00 - 14:00
 
 #### Til stede:
 * Mathias Lilleskov
