@@ -8,4 +8,4 @@
 * Lokale ø27-507a-2 er der gruppen mødes om tirsdagen og fredagen for at arbejde. I dette lokale afvikles vejledermødet.
 * Vi vil stræbe efter at udsende indkaldelsen senest klokken 12 dagen før, hvor vi også vedhæfter de dokumenter som vores vejleder måtte skulle forberede sig på op til mødet.
 * Mødet starter klokken 13.30 - 14.15, men det er ikke ensbetydende tiden skal overholdes.
-* Vi starter mødet med en statusopdatering hvor vi snakker om hvad der er foretaget siden sidst. Derefter følges der op med en gennemgang af den pågældende dagsorden.
+* Vi starter mødet med en statusopdatering hvor vi snakker om hvad der er foretaget siden sidst. Derefter følges der op med en gennemgang af den pågældende dagsorden. Til sidst i mødet snakkes der om hvad det næste skridt i projektet er og hvad der skal forberedes til næste vejledermøde.
