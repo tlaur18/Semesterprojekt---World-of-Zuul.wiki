@@ -7,7 +7,7 @@
 * 
 
 ### Mødelokation og mødetid
-* Lokale .... der hvor gruppen mødes om tirsdagen og arbejder.
+* Lokale ø27-507a-2 er der gruppen mødes om tirsdagen og arbejder og afvikler mødet.
 * Mødet starter klokken 13.30 - 14.15, men det er ikke ensbetydende med at mødet skal vare så længe til slut.
-Vi udsender indkaldelse senest klokken 12 dagen før, hvor vi også vedhæfter de dokumenter som vores vejleder måtte skulle kigge på.
+Vi vil stræbe efter at udsende indkaldelsen senest klokken 12 dagen før, hvor vi også vedhæfter de dokumenter som vores vejleder måtte skulle kigge på.
 
