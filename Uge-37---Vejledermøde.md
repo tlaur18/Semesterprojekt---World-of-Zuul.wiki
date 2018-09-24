@@ -1,4 +1,4 @@
-# Referat - Vejledermøde
+## Referat - Vejledermøde
 * Præsentation
 * Semesterprojektet
   * Drøftelse af projektet og projektforløbet
@@ -49,7 +49,7 @@
     * Ting vi mangler at snakke om nu.
     * Præsentér samarbejdsaftaler og vejlederaftaler.
 
-# Efterfølgende diskussion
+## Efterfølgende diskussion
 * Ordstyrer og referent vælges på ny i starten af hvert gruppemøde - både med og uden vejleder.
 * Lektier og andet der skal gøres til næste vejledermøde kan skrives op i Facebook-gruppe. Eventuelt lave en Google Drive-mappe med det hele i.
 * Referat og sådan noget kan eventuelt laves i et Google Docs-dokument og kan hives op på skærmen til møderne når der skrives referat.
