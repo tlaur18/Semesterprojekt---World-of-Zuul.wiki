@@ -11,10 +11,15 @@
 * Thomas Steenfeldt
 
 #### Forberedelse:
+* Ikke rigtigt noget tror jeg
 
 #### Dagsorden:
+* Gennemgang af opgave 6 i e-tivitet problemorienteret projektarbejde 03 om gruppeidentitet
+* Færdiggørelse og finpudsning af gruppekontrakt
+* Lave i hvert fald et udkast til vejledningskontrakten
 
 #### Referat:
+*
 
 # Tirsdag
 #### Lokation:
