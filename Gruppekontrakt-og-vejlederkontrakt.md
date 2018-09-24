@@ -1,5 +1,5 @@
 ## Gruppekontrakt
-
+Hej
 
 ## Vejlederkontrakt
 ### Forventning til vejleder  
