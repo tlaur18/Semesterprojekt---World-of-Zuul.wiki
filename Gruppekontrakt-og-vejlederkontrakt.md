@@ -1,5 +1,4 @@
 ## Gruppekontrakt
-Hej Med dig
 
 ## Vejlederkontrakt
 ### Forventning til vejleder  
