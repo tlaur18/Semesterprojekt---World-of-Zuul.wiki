@@ -57,6 +57,7 @@ Spille content idéerne blev blandt andet til:
   * Sandwich-spil: Man starter ud med et bestemt antal penge og vil købe en sandwich, og skal gennem nogle udfordringer for at tjene penge til at købe sandwichen. Det kunne blandt andet være gambling til man har nået sit mål (Prisen på sandwichen) for at gennemføre spillet.
   * Flaske-spil: Spilleren går rundt og samler flasker i skraldespandene for at tjene penge af pant.
 * Efter at have været gennem spille idéerne, så kom vi frem til at gambling-spil var en fint idé med mange muligheder. Vi gik derfor videre til at snakke om spillets opbyggelse i forhold til GUI og kodning. Men efter at have gennemgået idéen om et gambling-spil, så fremkom en anden spille idé som er et flaske-spil.
+* Til aller sidst lavede vi brainstorm over problemer vi eventuelt kan arbejde med. De blev skrevet ned i et word-dokument som ligger i onedrive-mappen.
 
 # Fredag
 #### Lokation:
