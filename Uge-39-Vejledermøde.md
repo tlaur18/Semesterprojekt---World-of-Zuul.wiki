@@ -15,7 +15,7 @@
 * Idégenerering
   * Gruppen gennemgår de forskellige spille idéer til vejlederen.
   * Sandwich-spillet kunne lyde som en god idé. Men da spillet indeholder gambling, så er det ikke etisk korrekt, og er derfor ikke den bedste idé.
-  * I stedet for at lave et SDU Guide-spil, så kunne man f.eks. lave et guide-spil for et bestemt lille område.
+  * I stedet for at lave et SDU Guide-spil, så kunne man f.eks. lave et guide-spil for et bestemt lille område. Men det kunne være svært at finde et problem til sådan en slags spil.
   * OOP kan bruges til matematik-spil.
   * World of Zuul er et simpelt spil, og skal derfor udvides med klasser.
   * Hav en mere fri brainstorm.
