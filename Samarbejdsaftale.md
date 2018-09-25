@@ -61,6 +61,13 @@
 * Med mindre andet aftales, deltager alle gruppens medlemmer til alle forelæsninger.
 * Så vidt muligt skrives kommentarer i koden for at gøre den så forståelig som mulig.
 
+### Deadlines
+* Uge 41: Postersession med præsentation af projektgrundlag
+* Uge 46: Midtvejsseminar (Udkast til rapport og foreløbig kode)
+* Uge 50 (14. december): Aflevering af kode
+* Uge 51 (21. december): Aflevering af rapport
+* Uge 1 (4. januar): EKSAMEN!!! ÅH NEJ DOG!
+
 ## Kontaktoplysninger:
 * Alexander Nguyen
   * Mail: alngu18@student.sdu.dk
