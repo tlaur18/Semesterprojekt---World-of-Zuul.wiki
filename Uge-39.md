@@ -39,8 +39,13 @@
 Mathias var forhindret på grund af manglende buskort
 
 #### Forberedelse:
+* Måske e-tivitet 04, men vi er ikke helt sikre siden deadline blev rykket.
 
 #### Dagsorden:
+* Kigge på vejledningsaftale
+* Brainstorm idéer til World of Zuul
+  * Generel spilidé/ programidé og ikke så meget hvordan vi har tænkt os at gøre.
+* Vejledermøde
 
 #### Referat:
 
