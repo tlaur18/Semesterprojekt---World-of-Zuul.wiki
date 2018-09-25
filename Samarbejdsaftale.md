@@ -26,8 +26,8 @@
 
 |                   | Referent | Ordstyrer |
 | ----------------- | -------- | --------- |
-| Alexander Nguyen  |     X    |           |
-| Jacob Wowk        |          |     X     |
+| Alexander Nguyen  |          |     X     |
+| Jacob Wowk        |     X    |           |
 | Mathias Lilleskov |          |           |
 | Morten Jensen     |          |           |
 | Thomas Steenfeldt |          |           |
