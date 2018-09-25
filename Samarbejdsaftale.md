@@ -66,7 +66,7 @@
 * Uge 46: Midtvejsseminar (Udkast til rapport og foreløbig kode)
 * Uge 50 (14. december): Aflevering af kode
 * Uge 51 (21. december): Aflevering af rapport
-* Uge 1 (4. januar): EKSAMEN!!! ÅH NEJ DOG!
+* Uge 1 - 4???????????: EKSAMEN!!! ÅH NEJ DOG!
 
 ## Kontaktoplysninger:
 * Alexander Nguyen
