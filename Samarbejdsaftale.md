@@ -70,7 +70,7 @@
   * Telefon: 21626779
 * Mathias Lilleskov
   * Mail: mathj18@student.sdu.dk
-  * Telefon:
+  * Telefon: 20688919
 * Morten Jensen
   * Mail: mortj18@student.sdu.dk
   * Telefon: 22300758
