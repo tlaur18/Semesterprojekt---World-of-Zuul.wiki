@@ -24,8 +24,7 @@
 * Næste vejledermøde vil foregå om tirsdagen i uge 40 kl. 13:30 til 14:15.
   * Den tidligere referent skal indkalde vejlederen til vejledermødet. Helst om mandagen inden kl 12.
   * Den tidligere referent vil blive tildelt rollen som ordstyrer til vejledermødet i uge 40. 
-  * Hvor langt er gruppen nået med idégenereringen?
-    * Helst vær halvt færdig med idégenereringen, da problemformuleringen skal være færdig uge 41.
+  * Gruppen SKAL helst være halvt færdigt med problemanalysen i uge 40.
 
 ### Github
 * Github skal være privat, så andre ikke kan se vores repository. Men vi sender i stedet for en invitation til vejlederen, så hun også har adgang til vores repository.
@@ -34,16 +33,15 @@
 * Organisering af ordstyrer og referent:
   * Efter at have været referent, så får man rollen som ordstyrer næste vejledermøde.
   * Personen som er referent er personen som skal sende en indkaldelse til vejlederen.
-* Arbejdstider:
-  * Hav en forestilling for hvor meget man arbejder på programmeringen af projektet i forhold til fælles eller individuelt arbejde.
-  * Arbejdsfordelingen behøves ikke at være alt for specifikt.
 * Gruppen vil modtage en godkendelse af kontaktoplysningerne.
+* Tilføj projektets deadlines.
 
 ### Vejledningsaftale
 * Vejlederen forventer at ALLE er tilstede til vejledermøderne.
 * Alle gruppemedlemmer er velforberedt til vejledermøderne. 
   * Hav E-tivitet klar til vejledermøderne!
-* Mødelokalet skal nævnes præcis hvor, så vejlederen er sikker på hvor det foregår.
+  * Ordstyrer SKAL læse dagsordenen inden vejledermødet.
+* Mødelokalet skal nævnes præcis hvor og hvornår, så vejlederen er sikker på hvor og hvornår det foregår.
 * Referent sender referatet til vejlederen efter vejledermødet. Referent vil få rollen som ordstyrer næste vejledermødet og har ansvaret for at indkalde vejlederen.
 
 ### Projektbedømmelse
