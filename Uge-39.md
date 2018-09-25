@@ -25,10 +25,18 @@
 
 # Tirsdag
 #### Lokation:
+* Ø27-507a-2
 
 #### Tidspunkt:
+* 8:00 - 16:00
 
 #### Til stede:
+* Alexander Nguyen
+* Jacob Wowk
+* Morten Jensen
+* Thomas Steenfeldt
+
+Mathias var forhindret på grund af manglende buskort
 
 #### Forberedelse:
 
