@@ -61,6 +61,21 @@
 * Med mindre andet aftales, deltager alle gruppens medlemmer til alle forelæsninger.
 * Så vidt muligt skrives kommentarer i koden for at gøre den så forståelig som mulig.
 
+## Kontaktoplysninger:
+* Alexander Nguyen
+  * Mail: alngu18@student.sdu.dk
+  * Telefon: 53344014
+* Jacob Wowk; Mail: jacjo18@student.sdu.dk; Telefon: 21626779
+* Mathias Lilleskov
+  * Mail: mathj18@student.sdu.dk
+  * Telefon:
+* Morten Jensen
+  * Mail: mortj18@student.sdu.dk
+  * Telefon: 22300758
+* Thomas Steenfeldt
+  * Mail: tlaur18@student.sdu.dk
+  * Telefon: 30953669
+
 
 
 
