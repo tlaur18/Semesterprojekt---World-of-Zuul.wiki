@@ -1,4 +1,3 @@
-## Vejlederkontrakt
 ### Forventning til vejleder  
 * Procesorienterede projektvejleder som udgangspunkt, hvor vejlederen ikke kommer med direkte løsninger, men sørger for at gruppens arbejdsproces forløber korrekt. Dog må der gerne være dele af andre vejledningstyper som produktvejledning, hvor vejlederen kommer med forslag til anvendelse og tolkning af teori og metode.
 * At vi kan bruge vores vejleder til at modtage kritik på udleverede dokumenter og finde brugbart materiale.
