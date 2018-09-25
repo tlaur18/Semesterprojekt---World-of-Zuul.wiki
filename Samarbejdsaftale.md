@@ -65,7 +65,9 @@
 * Alexander Nguyen
   * Mail: alngu18@student.sdu.dk
   * Telefon: 53344014
-* Jacob Wowk; Mail: jacjo18@student.sdu.dk; Telefon: 21626779
+* Jacob Wowk
+  * Mail: jacjo18@student.sdu.dk
+  * Telefon: 21626779
 * Mathias Lilleskov
   * Mail: mathj18@student.sdu.dk
   * Telefon:
