@@ -61,14 +61,26 @@ Spille content idéerne blev blandt andet til:
 
 # Fredag
 #### Lokation:
+* Ø27-507a-2
 
 #### Tidspunkt:
+* 8:30 - 12:00
 
 #### Til stede:
+* Alexander Nguyen
+* Jacob Wowk
+* Morten Jensen
+* Thomas Steenfeldt
+* Mathias Lilleskov
 
 #### Forberedelse:
+* Have overvejet problemer derhjemme
+* Gerne have lavet e-tivitet 04
 
 #### Dagsorden:
+* Kigge på brainstorm fra sidst og beslutte problem
+* Kigge på problemanalyse og sådan noget og nok begynde at gå i gang (HUSK DEN SKAL VÆRE MINDST HALVVEJS FÆRDIG PÅ TIRDAG!)
+* Måske kigge lidt på World of Zuul-koden.
 
 #### Referat:
 
