@@ -85,5 +85,12 @@ Spille content idéerne blev blandt andet til:
 #### Referat:
 * vi gennemgår hvad vores overvejelser har været og køre slaviske vurderinger af de forskellige problemer og bliver enige om problemstillingen bliver kategoriseret i grøn som god ide, gul som semi god ide og rød for hvis vi syntes det er en god ide. 
 
+* efter 2 timers gennemgang af problemer er vi alle blevet enige om at fokusere på emnet brandsikkerhed. 
+
+* vi har udarbejdet en masse forskellige ideer til spillet. 
+
+* vi begyndte på at lave en foranalyse for vi kunne udarbejde en problemstilling. 
+
+* (husk at spørge Lone om man må lave forbedringer til koderne efter man har afleveret dem)
 
 
