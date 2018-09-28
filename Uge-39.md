@@ -83,4 +83,7 @@ Spille content idéerne blev blandt andet til:
 * Måske kigge lidt på World of Zuul-koden.
 
 #### Referat:
+* vi gennemgår hvad vores overvejelser har været og køre slaviske vurderinger af de forskellige problemer og bliver enige om problemstillingen bliver kategoriseret i grøn som god ide, gul som semi god ide og rød for hvis vi syntes det er en god ide. 
+
+
 
