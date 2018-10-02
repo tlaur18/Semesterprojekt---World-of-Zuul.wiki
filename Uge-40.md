@@ -34,6 +34,7 @@
 * Evt. kigge på World of Zulls kode
 
 #### Logbog:
+* Startede med at lave en opsamling af hvor langt vi er med projektet
 * vi har startet med at diskutere i forhold til hvilke dele af vores emne vi gerne vil ind på, når man ser på brandsikkerhed. 
 * Vi har debatteret gruppeopgaverne fra e-tivitet 5 og udvalgt værktøjer vi vil bruge i projektet.
 * Vi har lavet et problemtræ og valgt hvor vi skal afgrænse den.
