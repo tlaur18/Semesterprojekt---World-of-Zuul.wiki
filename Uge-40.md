@@ -17,13 +17,14 @@
 * Overvejelser til problemgrundlaget.
 
 #### Dagsorden:
+* Gruppeopgaver til e-tivitet 5.
 * Definere og arbejde med vores problemgrundlag.
 * Vejledermøde.
+  * Spørg Lone om det er okay at bruge trello
 * Arbejde med midtvejsevalueringen som Lone har sendt.
-* Gruppeopgaver til e-tivitet 5.
 * Kigge på Tidsplan.
 * Evt. Poster til fremlæggelse. 
-* Spørg Lone om det er okay at bruge trello
+* Evt. kigge på World of Zulls kode
 
 #### Referat:
 
