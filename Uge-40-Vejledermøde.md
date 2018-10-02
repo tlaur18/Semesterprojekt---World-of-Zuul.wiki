@@ -15,9 +15,8 @@
 
 ## Referat
 
-* der er en et billede (figur 5.3 ) side 17 der visser hvordan vi kan opbygge vores problem analyse.
-og den skal vi følge før vi kan lave vores problemstilling. 
-* problem analysen skal stå inde i projektgrundlaget. 
+* Der er en et billede (figur 5.3 ) side 17 i kapitel 5 ad Dahl der viser hvordan vi kan opbygge vores problemanalyse. Den skal vi følge før vi kan lave vores problemstilling. 
+* Problemanalysen skal stå inde i projektgrundlaget. 
 * læs "aflevering af projektgrundlag i uge 41" delen, for at få en bedre forståelse for hvordan vi skal stille det op og hvordan vi skal lave det. 
 * vores problemtræ høre til i vores problemanalyse og ikke i vores metoder, vi skal læse e-tivitet 5 for at få forklaret metode delen. 
 * vi skal have definere vores problem, igennem e-tivitet 5. 
