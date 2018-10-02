@@ -20,9 +20,13 @@
 * Gruppeopgaver til e-tivitet 5.
 * Definere og arbejde med vores problemgrundlag.
 * Vejledermøde.
-  * Spørg Lone om det er okay at bruge trello.
+  * Spørg Lone om det er okay at bruge Trello og hvordan vi skal dele den.
   * vi skal have tilføjet Lone til vores Github uden at skulle gøre den offentlig.
   * vi skal spørge Lone om hvordan eksamen kommer til at foregå, og hvornår den specifikke deadline er.
+  * hvordan skal tidsplanen stilles op og generelt hvordan vi skal gøre det. 
+  * hvordan kommer poster session til at foregå.
+  * hvordan skal vi forholde os til problem analysen. 
+
 
 * Arbejde med midtvejsevalueringen som Lone har sendt.
 * Kigge på Tidsplan.
