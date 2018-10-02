@@ -35,5 +35,5 @@
 * Vi mangler en opstarter i gruppen og kan derfor komme til at gå i stå i arbejdet. Der er forskellige metoder til at løse dette: Vi kunne lave standing meetings, og tage pauser. Man kunne også lave en to do liste og betyder at vi må gå hjem når den er blevet fikset og det vil være en stor motivations faktor for at være mere produktive. Man kunne lave den som en ekstra kolonne i Trello som kunne hedde dagsliste.
 * Vi mødes først med Lone igen om 3 uger uden at tage højde for Poster meetings.
 
-### Andet der ikke direkte har med projektet at gøre
+#### Andet der ikke direkte har med projektet at gøre
 * Til tutormøderne skal Thomas og Mathias prøve selv at tage kontakt til deres tutorer for at høre om deres møde.
