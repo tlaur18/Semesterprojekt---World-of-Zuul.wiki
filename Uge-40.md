@@ -20,13 +20,22 @@
 * Gruppeopgaver til e-tivitet 5.
 * Definere og arbejde med vores problemgrundlag.
 * Vejledermøde.
-  * Spørg Lone om det er okay at bruge trello
+  * Spørg Lone om det er okay at bruge trello.
+  * vi skal have tilføjet Lone til vores Github uden at skulle gøre den offentlig.
+  * vi skal spørge Lone om hvordan eksamen kommer til at foregå, og hvornår den specifikke deadline er.
+
 * Arbejde med midtvejsevalueringen som Lone har sendt.
 * Kigge på Tidsplan.
 * Evt. Poster til fremlæggelse. 
 * Evt. kigge på World of Zulls kode
 
 #### Referat:
+* vi har startet med at diskutere i forhold til hvilke dele af vores emne vi gerne vil ind på, når man ser på brandsikkerhed. 
+* vi har lavet et problemtræ og valgt hvor vi skal afgrænse den.
+* vi har oprettet en trello gruppe og skal undervejs smide nogen punkter ind på den. 
+* vi har debatteret gruppe opgaverne fra e-tivitet 5.
+* vi har rettet og forsat på vores problemgrundlag. 
+
 
 # Fredag
 #### Lokation:
