@@ -13,8 +13,8 @@
 * Thomas Steenfeldt
 
 #### Forberedelse:
-* læse e-tivitet 5.
-* overvejelser til problemgrundlaget.
+* Læse e-tivitet 5.
+* Overvejelser til problemgrundlaget.
 
 #### Dagsorden:
 * Definere og arbejde med vores problemgrundlag.
