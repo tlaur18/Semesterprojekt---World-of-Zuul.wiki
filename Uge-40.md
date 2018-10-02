@@ -17,14 +17,13 @@
 * overvejelser til problemgrundlaget.
 
 #### Dagsorden:
-* definere og arbejde med vores problemgrundlag.
-* vejledermøde.
-* arbejde med midtvejsevalueringen som Lone har sendt.
-* gruppe opgaver til e-tivitet 5.
-* kigge på Tidsplan.
-* evt. Poster til fremlæggelse. 
-
-* spørg Lone om det er okay at bruge trello
+* Definere og arbejde med vores problemgrundlag.
+* Vejledermøde.
+* Arbejde med midtvejsevalueringen som Lone har sendt.
+* Gruppeopgaver til e-tivitet 5.
+* Kigge på Tidsplan.
+* Evt. Poster til fremlæggelse. 
+* Spørg Lone om det er okay at bruge trello
 
 
 
