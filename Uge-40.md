@@ -3,7 +3,12 @@
 
 #### Tidspunkt: 8:00 - 16:00
 
-#### Til stede: Alexander, Morten, Jakob, Thomas og Mathias
+#### Til stede: 
+* Alexander
+* Morten
+* Jakob
+* Thomas
+* Mathias
 
 #### Forberedelse:
 
