@@ -25,6 +25,18 @@
 * Evt. Poster til fremlæggelse. 
 * Spørg Lone om det er okay at bruge trello
 
+#### Referat:
 
+# Fredag
+#### Lokation:
+
+#### Tidspunkt:
+
+#### Til stede:
+
+#### Forberedelse:
+
+#### Dagsorden:
 
 #### Referat:
+
