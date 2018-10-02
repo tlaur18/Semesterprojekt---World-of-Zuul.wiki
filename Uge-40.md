@@ -4,11 +4,11 @@
 #### Tidspunkt:   8:30 til 16:00
 
 #### Til stede:  
-*Alexander Nguyen   (ordstyre) 
-*Jacob Wowk         (referent)
-*Mathias Lilleskov  (logbog)
-*Morten Jensen
-*Thomas Steenfeldt
+* Alexander Nguyen   (ordstyre) 
+* Jacob Wowk         (referent)
+* Mathias Lilleskov  (logbog)
+* Morten Jensen
+* Thomas Steenfeldt
 
 #### Forberedelse:
 læse e-tivitet 5.
