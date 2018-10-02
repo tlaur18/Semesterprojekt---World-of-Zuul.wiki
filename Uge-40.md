@@ -35,10 +35,11 @@
 
 #### Logbog:
 * vi har startet med at diskutere i forhold til hvilke dele af vores emne vi gerne vil ind på, når man ser på brandsikkerhed. 
-* vi har debatteret gruppeopgaverne fra e-tivitet 5 og udvalgt værktøjer vi vil bruge i projektet.
-* vi har lavet et problemtræ og valgt hvor vi skal afgrænse den.
-* vi har oprettet en Trello gruppe så vi kan holde styr på hvor langt vi er i projektet. 
-* vi har rettet og forsat på vores projektgrundlag.
+* Vi har debatteret gruppeopgaverne fra e-tivitet 5 og udvalgt værktøjer vi vil bruge i projektet.
+* Vi har lavet et problemtræ og valgt hvor vi skal afgrænse den.
+* Vi har oprettet en Trello gruppe så vi kan holde styr på hvor langt vi er i projektet. 
+* Vi har rettet og forsat på vores projektgrundlag.
+* Vi har fået delt vores Trello og GitHub med Lone, så hun kan tilgå dem.
 * 
 
 
