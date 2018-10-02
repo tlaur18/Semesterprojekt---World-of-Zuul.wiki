@@ -37,11 +37,11 @@
 
 |                   | Logbog |
 | ----------------- | ------ |
-| Alexander Nguyen  |        |
+| Alexander Nguyen  |    X   |
 | Jacob Wowk        |        |
 | Mathias Lilleskov |        |
 | Morten Jensen     |        |
-| Thomas Steenfeldt |   X    |
+| Thomas Steenfeldt |        |
 
 * Det forventes, at alle de, ifølge logbogen, aftalte deadlines overholdes. Er dette ikke muligt, skal det angives i logbogen hvorfor tidsgrænsen ikke er overholdt.
 
