@@ -19,8 +19,8 @@
 * Problemanalysen skal stå inde i projektgrundlaget. 
 * Læs "aflevering af projektgrundlag i uge 41"-delen, for at få en bedre forståelse for hvordan vi skal stille det op og hvordan vi skal lave det. 
 * Vores problemtræ hører til i vores problemanalyse og ikke i vores metoder, vi skal læse introduktionen af e-tivitet 5 for at få forklaret metode-delen. 
-* Vi skal have definere vores problem igennem e-tivitet 5.
-* i det problemorienteret projekt arbejde er en problematisering iforhold til e-tivitet 5. 
+* Vi skal have defineret vores problem igennem e-tivitet 5. (Hvilken type problem det er (Teoretisk problemstilling og/eller praktisk problemstilling)).
+* I det problemorienteret projektarbejde er en problematisering iforhold til e-tivitet 5. 
 det kunne også være et praktisk problem, da der kan være en konsekvent løsningsmetode. kernen er en konstruktion metode. det kan også ses når vi går ned i dybten af at analysere world of zuul(konstruktionsmetode). 
 
 * vi har ikke en enkel løsnings metode da der er mange forskellige steps. vores projekt en konstruktiv løsningsmetode.
