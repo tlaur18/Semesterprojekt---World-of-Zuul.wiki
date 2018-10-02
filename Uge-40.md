@@ -11,18 +11,18 @@
 * Thomas Steenfeldt
 
 #### Forberedelse:
-læse e-tivitet 5.
-overvejelser til problemgrundlaget.
+* læse e-tivitet 5.
+* overvejelser til problemgrundlaget.
 
 #### Dagsorden:
-definere og arbejde med vores problemgrundlag.
-vejledermøde.
-arbejde med midtvejsevalueringen som Lone har sendt.
-gruppe opgaver til e-tivitet 5.
-kigge på Tidsplan.
-evt. Poster til fremlæggelse. 
+* definere og arbejde med vores problemgrundlag.
+* vejledermøde.
+* arbejde med midtvejsevalueringen som Lone har sendt.
+* gruppe opgaver til e-tivitet 5.
+* kigge på Tidsplan.
+* evt. Poster til fremlæggelse. 
 
-spørg Lone om det er okay at bruge trello
+* spørg Lone om det er okay at bruge trello
 
 
 
