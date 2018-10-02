@@ -1,7 +1,9 @@
 # Tirsdag
-#### Lokation:   Ø27-507a-2
+#### Lokation:
+* Ø27-507a-2
 
-#### Tidspunkt:   8:30 til 16:00
+#### Tidspunkt:
+* 8:30 til 16:00
 
 #### Til stede:  
 * Alexander Nguyen   (ordstyre) 
