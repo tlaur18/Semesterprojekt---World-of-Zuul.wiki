@@ -33,12 +33,13 @@
 * Evt. Poster til fremlæggelse. 
 * Evt. kigge på World of Zulls kode
 
-#### Referat:
+#### Logbog:
 * vi har startet med at diskutere i forhold til hvilke dele af vores emne vi gerne vil ind på, når man ser på brandsikkerhed. 
+* vi har debatteret gruppeopgaverne fra e-tivitet 5 og udvalgt værktøjer vi vil bruge i projektet.
 * vi har lavet et problemtræ og valgt hvor vi skal afgrænse den.
-* vi har oprettet en trello gruppe og skal undervejs smide nogen punkter ind på den. 
-* vi har debatteret gruppe opgaverne fra e-tivitet 5.
-* vi har rettet og forsat på vores problemgrundlag. 
+* vi har oprettet en Trello gruppe så vi kan holde styr på hvor langt vi er i projektet. 
+* vi har rettet og forsat på vores projektgrundlag.
+* 
 
 
 # Fredag
@@ -53,4 +54,3 @@
 #### Dagsorden:
 
 #### Referat:
-
