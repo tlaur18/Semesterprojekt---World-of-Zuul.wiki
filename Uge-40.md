@@ -1,9 +1,9 @@
 # Tirsdag
-#### Lokation:
+#### Lokation: 
 
-#### Tidspunkt:
+#### Tidspunkt: 8:00 - 16:00
 
-#### Til stede:
+#### Til stede: Alexander, Morten, Jakob, Thomas og Mathias
 
 #### Forberedelse:
 
