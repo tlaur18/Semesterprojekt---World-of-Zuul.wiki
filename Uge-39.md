@@ -18,7 +18,7 @@
 * Færdiggørelse og finpudsning af gruppekontrakt
 * Lave i hvert fald et udkast til vejledningskontrakten
 
-#### Referat:
+#### Logbog:
 * Startede med at kigge lidt på opgave 6 i e-tiviteten, men nåede ikke rigtigt så meget, da vi manglede to af vores gruppemedlemmer.
 * Vi fik færdiggjort vores samarbejdsaftale og sendt den til vejlederen.
 * Vi fik lavet en vejledningsaftale og sendt den til vejlederen. Vi er dog ikke sikre på om vi har lavet den ordentlig, men det kan vi høre ved tirsdagens vejledermøde.
