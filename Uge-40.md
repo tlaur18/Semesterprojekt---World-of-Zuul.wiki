@@ -41,7 +41,6 @@
 * Vi har oprettet en Trello gruppe så vi kan holde styr på hvor langt vi er i projektet. 
 * Vi har rettet og forsat på vores projektgrundlag.
 * Vi har fået delt vores Trello og GitHub med Lone, så hun kan tilgå dem.
-* 
 
 
 # Fredag
