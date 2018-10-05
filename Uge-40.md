@@ -69,3 +69,19 @@
 
 #### Logbog:
 * Vi startede med at lave Midtvejsevaluering
+* Fordelingen af dagens arbejde jævnfør dagsorden
+* Fordeling af lektier til tirsdag
+
+#### Hjemmearbejde til Tirsdag
+* projektoplag (Alle)
+* Poster (jacob)
+* Projektgrundlag 
+   * Problemformulering (Thomas)
+   * Metoder (Morten)
+   * Koncept (Mathias & Alexander)
+
+#### Arbejdsplan Tirsdag
+* Tidsplan
+* Posteren Færdiggøres
+* Print Poster
+* Rollefordeling
