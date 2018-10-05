@@ -45,13 +45,27 @@
 
 # Fredag
 #### Lokation:
+* Ø27-507a-2
 
 #### Tidspunkt:
+* 8:30 til 10:00
 
 #### Til stede:
+* Alexander Nguyen   
+* Jacob Wowk         
+* Mathias Lilleskov  
+* Morten Jensen      (logbog)
+* Thomas Steenfeldt
 
 #### Forberedelse:
 
 #### Dagsorden:
+* Midtvejsevaluering
+* Poster til Postersession
+*Projektgrundlag
+** Problemformulering
+** Metoder
+** tidsplan
 
-#### Referat:
+#### Logbog:
+* Vi startede med at lave Midtvejsevaluering
