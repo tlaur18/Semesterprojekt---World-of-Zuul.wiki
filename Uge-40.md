@@ -85,4 +85,8 @@
 * Posteren Færdiggøres
 * Print Poster
 * Rollefordeling
+   * Reviewer/Feedback: jacob
+   * Referant: Mathias
+   * Præsentanter: Morten & Thomas
+   * Ordstyrer: Alexander
 * Gennemgang af Præsentation
