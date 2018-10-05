@@ -74,7 +74,7 @@
 
 #### Hjemmearbejde til Tirsdag
 * projektoplag (Alle)
-* Poster (jacob)
+* Poster (Jacob)
 * Projektgrundlag 
    * Problemformulering (Thomas)
    * Metoder (Morten)
@@ -85,3 +85,4 @@
 * Posteren Færdiggøres
 * Print Poster
 * Rollefordeling
+* Gennemgang af Præsentation
