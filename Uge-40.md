@@ -60,9 +60,9 @@
 #### Forberedelse:
 
 #### Dagsorden:
-* Midtvejsevaluering
-* Poster til Postersession
-*Projektgrundlag
+** Midtvejsevaluering
+** Poster til Postersession
+** Projektgrundlag
 ** Problemformulering
 ** Metoder
 ** tidsplan
