@@ -80,7 +80,7 @@
    * Metoder (Morten)
    * Koncept (Mathias & Alexander)
 
-#### Arbejdsplan Tirsdag
+#### Dagsorden Tirsdag
 * Tidsplan
 * Posteren Færdiggøres
 * Print Poster
