@@ -4,16 +4,16 @@
   * implementere opsættelse af røgalarm i vores spil (rettet mod beredskabsstyrelsen)
 
 * Faldgrupper?
- * Tænkt over forskellige typer af beboelser
- * Uddybelse af hvordan man skal agere i tilfælde af brand
+   * Tænkt over forskellige typer af beboelser
+   * Uddybelse af hvordan man skal agere i tilfælde af brand
 
 * Underspørgsmålende
- * skal være mere handlingsorienteret, istedet for åbne spørgsmål
- * mere fokus 
- * perspektivering (omformulere underspørgsmålene)
+    * skal være mere handlingsorienteret, istedet for åbne spørgsmål
+    * mere fokus 
+    * perspektivering (omformulere underspørgsmålene)
 
 * Metoderne
- * Overvej gamefication som et afsnit i vores projekt (hvordan vi vil lave det til et spil)
+     * Overvej gamefication som et afsnit i vores projekt (hvordan vi vil lave det til et spil)
 
 
 
