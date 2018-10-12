@@ -34,7 +34,7 @@ Jacob kom ikke. Det ligner ikke han så Facebook-beskeden som blev lagt op i gå
 #### Til stede:
 * Alexander Nguyen
 * Jacob Wowk
-* Mathias Lilleskov (Han stod for sent op, så kom lige ## timer for sent)
+* Mathias Lilleskov (Han stod for sent op, så kom lige et par timer for sent)
 * Morten Jensen
 * Thomas Steenfeldt
 
