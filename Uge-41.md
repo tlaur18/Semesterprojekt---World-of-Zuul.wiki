@@ -50,14 +50,26 @@ Jacob kom ikke. Det ligner ikke han så Facebook-beskeden som blev lagt op i gå
 
 # Fredag
 #### Lokation:
+* Ø27-507a-2
 
 #### Tidspunkt:
+* 8:00 - 10:00
 
 #### Til stede:
+* Alexander Nguyen
+* Jacob Wowk
+* Mathias Lilleskov
+* Morten Jensen
+* Thomas Steenfeldt
 
 #### Forberedelse:
+* Intet forberedelse
 
 #### Dagsorden:
+* Videre arbejde af projektgrundlag
 
 #### Referat:
-
+* Vi gik i gang med at undersøge gamification og overveje om det ville give mening at tilføje det til vores projektgrundlag.
+* Videre arbejde af projektgrundlag:
+  * Vi lavede om på vores spørgsmål til problemformuleringen så det blev mere handlingorienteret.
+* Titelblad færdiggjort.
