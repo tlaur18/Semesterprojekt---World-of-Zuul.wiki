@@ -14,6 +14,6 @@
 
 * Metoderne.
      * Overvej gamefication som et afsnit i vores projekt (hvordan vi vil lave det til et spil).
-
+          * Hvis Lone insistere på at vi har et gamification afsnit, så bliver det i rapporten.
 
 
