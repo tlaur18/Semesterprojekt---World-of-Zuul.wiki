@@ -16,8 +16,13 @@
 #### Dagsorden:
 * Fordele grupperoller.
 * Fælles gennemgang af kode og udførelse af opgaver fra projektoplægget.
+* Kigge på krav, design, implementering, test osv.?
 * Kom med idéer til hvad der skal ske?
-* Kigge på krav og design?
+* Vejledermøde.
+* Finpudsning af vejledermødereferat, hvorefter det videresendes til vejlederen.
+* Skrivning af logbog
+* Diskutere næste møde ift. forberedelse og dagsorden.
+* Tak for i dag.
 
 #### Referat:
 
