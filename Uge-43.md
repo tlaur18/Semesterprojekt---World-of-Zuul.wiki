@@ -6,12 +6,15 @@
 * 8:30 til 16:00
 
 #### Til stede:
-
+* Alexander Nguyen (Logbog)
+* Jacob Wowk (Ordstyrer) (Sov over sig og kom ca. 2 timer for sent)
+* Mathias Lilleskov (Referent)
+* Morten Jensen
+* Thomas Steenfeldt
 
 #### Forberedelse:
 * Kigge på World Of Zuul-koden.
 * Ideer til vores spil.
-
 
 #### Dagsorden:
 * Fordele grupperoller.
