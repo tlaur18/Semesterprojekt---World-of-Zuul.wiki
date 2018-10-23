@@ -1,7 +1,7 @@
 ## Dagsorden:
-* Status.
-* Opfølgning på online kurser – E-tiviteter.
-* Gennemgang af vores World of Zuul idé.
+* Status. (Nåede vi ikke pga. vejlederens sygdom)
+* Opfølgning på online kurser – E-tiviteter. (Nåede vi ikke pga. vejlederens sygdom)
+* Gennemgang af vores World of Zuul idé. (Nåede vi ikke pga. vejlederens sygdom)
 * Spørgsmål fra gruppen vedrørende projektet?
 * Spørgsmål til Lone.
   
