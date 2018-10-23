@@ -9,7 +9,7 @@
 
 
 #### Forberedelse:
-* Kigge på World Of Zuul koden 
+* Kigge på World Of Zuul-koden.
 * Ideer til vores spil.
 
 
