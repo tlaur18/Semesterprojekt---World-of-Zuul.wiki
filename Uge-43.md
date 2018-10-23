@@ -28,6 +28,11 @@
 * Tak for i dag.
 
 #### Referat:
+* Vi startede dagen ud med at kigge på World of Zuul koden og prøve at gennemgå "SI1 Projektoplæg, del 1".
+* Gennemgår kravspecifikationer i forhold til ikke funktionelle og funktionelle krav.
+* Vi lavede en visualisering af vores spil for at have en bedre forståelse af hvordan spille-koden skal opbygges.
+* Vejledermøde.
+* Rette på det færdiggjorte projektgrundlag med feedback.
 
 # Fredag
 #### Lokation:
