@@ -7,6 +7,10 @@
   
 
 ## Referat
+* få beskrivet konstruktionsmetoder fra modul 2 og få det implementeret det
+* husk at skellne mellem metoder 
+* tidsplan er fin, hvis vi bare husker at arbejde detaljeret
+* beskrive rammen som vores spil bevæger sig i, også genaflevere det reviderede projektgrundlag til Lone idag.
 * 
 
 #### Andet der ikke direkte har med projektet at gøre
