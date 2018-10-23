@@ -14,12 +14,10 @@
 
 
 #### Dagsorden:
-* Status
-* Opfølgning på online kurser – E-tiviteter
-* Gennemgang af vores World of Zuul idé
-* Spørgsmål fra gruppen vedrørende projektet?
-* vores kravspecifikationer(e-tivitet 3). 
-* at skabe et program. (e-tivitet 2)
+* Fordele grupperoller.
+* Fælles gennemgang af kode og udførelse af opgaver fra projektoplægget.
+* Kom med idéer til hvad der skal ske?
+* Kigge på krav og design?
 
 #### Referat:
 
