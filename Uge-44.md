@@ -1,27 +1,35 @@
 # Tirsdag
+#### Lokation:
+* Ø27-507a-2
 
-Lokation:
+#### Tidspunkt:
+* 8:30 til 16:00
 
-Tidspunkt:
+#### Til stede:
+* Alexander Nguyen (Logbog)
+* Jacob Wowk (Ordstyrer) (Sov over sig og kom ca. 2 timer for sent)
+* Mathias Lilleskov (Referent)
+* Morten Jensen
+* Thomas Steenfeldt
 
-Til stede:
+#### Forberedelse:
+* Kigge på e-tivitet 7 på BlackBoard
 
-Forberedelse:
+#### Dagsorden:
+* 
 
-Dagsorden:
+#### Referat:
+* 
 
-Referat:
+# Fredag
+#### Lokation:
 
-Fredag
+#### Tidspunkt:
 
-Lokation:
+#### Til stede:
 
-Tidspunkt:
+#### Forberedelse:
 
-Til stede:
+#### Dagsorden:
 
-Forberedelse:
-
-Dagsorden:
-
-Referat:
+#### Referat:
