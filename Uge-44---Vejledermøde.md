@@ -1,1 +1,9 @@
-and
+## Dagsorden:
+* Status.
+* Opfølgning på online kurser – E-tiviteter.
+* Gennemgang af vores World of Zuul idé.
+* Spørgsmål til Lone.
+  
+
+## Referat
+* 
