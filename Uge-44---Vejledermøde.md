@@ -15,6 +15,4 @@
 * Hvordan fordeler vi arbejdet med skrivning af rapporten? Samme måde som med programmeringen? 
 ** Det er en god idé at skrive i mindre afsnit, og lave andre gruppemedlemmer review dem, så man hele tiden sikrer at alle elementer er med, og at man holder rapporten i samme sprog/retning. 
 * Vi udarbejder vores rapport i Word. 
-* Bestil pizza
 * Næste møde vejledermøde er kl 9.15 Fredag d.9/11-18
-* 
