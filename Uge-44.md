@@ -18,8 +18,14 @@
 #### Dagsorden:
 * 
 
-#### Referat:
-* 
+#### Logbog:
+
+*  vi har gennemgået Mortens ide og ændringer til Fire Escape, og leget med tanken om en step-counter og en health-bar.
+
+* vi har måske tænkts sig at hvis man kommer over et bestemt antal steps, som bliver øget for hver gang du skifter rum, og når du har brugt et bestemt antal steps op, vil ilden sprede sig. 
+
+* vi har lavet en dagsorden for dagen: 
+** saf
 
 # Fredag
 #### Lokation:
