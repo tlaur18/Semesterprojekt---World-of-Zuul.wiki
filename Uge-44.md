@@ -35,7 +35,9 @@
   med at se ud, vi mener at det skal være meget standart. 
 * vi har fået opdateret vores kanban board på trello. 
 * vi har snakket om hvordan vores spil skal ende med at se ud, og blev enige om at vi vil fokusere på det tekst baserede spil, som vi har tænkt os at bygge vores GUI op ud fra. 
-*
+* vi har delt os op i 2 hold, hvor vi arbejder med forskellige funktioner i vores tekstbaserede spil. 
+   * Morten og Alexander arbejder med de har implementeret health, og bygger på restart game funktionen. 
+   * Mathias, Thomas og jacob har arbejdet med at skabe og tilføje objekter, og gøre det muligt at tilføje det specifikke rum, vi er igang med at implementere en inventory, som man skal kunne bruge TAKE og DROP funktionen til 
 
     
 # Fredag
