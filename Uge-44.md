@@ -27,17 +27,16 @@
 
 #### Logbog:
 
-*  vi har gennemgået Mortens ide og ændringer til Fire Escape, og leget med tanken om en step-counter og en health-bar.
-
-* vi har måske tænkts sig at hvis man kommer over et bestemt antal steps, som bliver øget for hver gang du skifter rum, og når du har brugt et bestemt antal steps op, vil ilden sprede sig. 
-
-* vi snakkede E-tivitet 7 om hvordan vi skal stille vores rapport op og hvordan vi forventer at det ender ud 
+* Vi har gennemgået Mortens ide og ændringer til Fire Escape, og leget med tanken om en step-counter og en health-bar.
+* Vi har måske tænkt os at hvis man kommer over et bestemt antal steps, som bliver øget for hver gang du skifter rum, og når rammer et bestemt antal steps, så vil ilden sprede sig. 
+* Vi snakkede E-tivitet 7 om hvordan vi skal stille vores rapport op og hvordan vi forventer at det ender ud 
   med at se ud, vi mener at det skal være meget standart. 
-* vi har fået opdateret vores kanban board på trello. 
-* vi har snakket om hvordan vores spil skal ende med at se ud, og blev enige om at vi vil fokusere på det tekst baserede spil, som vi har tænkt os at bygge vores GUI op ud fra. 
-* vi har delt os op i 2 hold, hvor vi arbejder med forskellige funktioner i vores tekstbaserede spil. 
-   * Morten og Alexander arbejder med de har implementeret health, og bygger på restart game funktionen. 
-   * Mathias, Thomas og jacob har arbejdet med at skabe og tilføje objekter, og gøre det muligt at tilføje det specifikke rum, vi er igang med at implementere en inventory, som man skal kunne bruge TAKE og DROP funktionen til 
+* Vi har fået opdateret vores kanban board på Trello. 
+* Vi har snakket om hvordan vores spil skal ende med at se ud, og blev enige om at vi vil fokusere på det tekst baserede spil, som vi har tænkt os at bygge vores GUI op ud fra. 
+* Vi har delt os op i 2 hold, hvor vi arbejder med forskellige funktioner i vores tekstbaserede spil. 
+
+* Morten og Alexander arbejder med de her implementeret health, og bygger på restart game funktionen. 
+* Mathias, Thomas og Jacob har arbejdet med at skabe og tilføje objekter, og gøre det muligt at tilføje det specifikke rum, vi er igang med at implementere en inventory, som man skal kunne bruge TAKE og DROP funktionen til.
 
     
 # Fredag
