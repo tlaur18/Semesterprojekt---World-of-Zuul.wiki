@@ -16,7 +16,14 @@
 * Kigge på e-tivitet 7 på BlackBoard
 
 #### Dagsorden:
-* 
+    * E-tivitet 7
+    * Opdater kanban board. 
+    * Færdigbeslutte spillets koncept.
+    * Udarbejde spillet
+    * PP-dag
+    * Vejledermøde
+    * Færdiggørelse
+    * send Referat til lone.
 
 #### Logbog:
 
@@ -24,9 +31,13 @@
 
 * vi har måske tænkts sig at hvis man kommer over et bestemt antal steps, som bliver øget for hver gang du skifter rum, og når du har brugt et bestemt antal steps op, vil ilden sprede sig. 
 
-* vi har lavet en dagsorden for dagen: 
-** saf
+* vi snakkede E-tivitet 7 om hvordan vi skal stille vores rapport op og hvordan vi forventer at det ender ud 
+  med at se ud, vi mener at det skal være meget standart. 
+* vi har fået opdateret vores kanban board på trello. 
+* vi har snakket om hvordan vores spil skal ende med at se ud, og blev enige om at vi vil fokusere på det tekst baserede spil, som vi har tænkt os at bygge vores GUI op ud fra. 
+*
 
+    
 # Fredag
 #### Lokation:
 
