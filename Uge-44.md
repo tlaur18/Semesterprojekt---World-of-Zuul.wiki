@@ -37,8 +37,10 @@
    
 # Fredag
 #### Lokation:
+* Ø27-507a-2
 
 #### Tidspunkt:
+* 8:15 - 12:00
 
 #### Til stede:
 * Alexander Nguyen
