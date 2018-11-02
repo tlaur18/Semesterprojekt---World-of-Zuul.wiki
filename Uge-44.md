@@ -41,6 +41,12 @@
 #### Tidspunkt:
 
 #### Til stede:
+* Alexander Nguyen
+* Jacob Wowk
+* Morten Jensen (logbog)
+* Thomas Steenfeldt
+
+Mathias Lilleskov var nødt til at blive hjemme på grund af sygdom. Hans logbog-rolle er derfor ført videre til Morten Jensen.
 
 #### Forberedelse:
 
