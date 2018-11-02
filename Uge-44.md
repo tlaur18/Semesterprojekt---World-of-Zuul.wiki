@@ -16,14 +16,14 @@
 * Kigge på e-tivitet 7 på BlackBoard
 
 #### Dagsorden:
-    * E-tivitet 7
-    * Opdater kanban board. 
-    * Færdigbeslutte spillets koncept.
-    * Udarbejde spillet
-    * PP-dag
-    * Vejledermøde
-    * Færdiggørelse
-    * send Referat til lone.
+* E-tivitet 7
+* Opdater kanban board. 
+* Færdigbeslutte spillets koncept.
+* Udarbejde spillet
+* PP-dag
+* Vejledermøde
+* Færdiggørelse
+* Send Referat til lone.
 
 #### Logbog:
 
