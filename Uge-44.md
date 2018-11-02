@@ -51,6 +51,7 @@
 Mathias Lilleskov var nødt til at blive hjemme på grund af sygdom. Hans logbog-rolle er derfor ført videre til Morten Jensen.
 
 #### Forberedelse:
+* Ikke rigtigt noget
 
 #### Dagsorden:
 
