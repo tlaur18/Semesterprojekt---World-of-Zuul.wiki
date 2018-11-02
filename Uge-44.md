@@ -44,11 +44,12 @@
 
 #### Til stede:
 * Alexander Nguyen
-* Jacob Wowk
 * Morten Jensen (logbog)
 * Thomas Steenfeldt
 
 Mathias Lilleskov var nødt til at blive hjemme på grund af sygdom. Hans logbog-rolle er derfor ført videre til Morten Jensen.
+
+Jacob Wowk dukkede heller ikke op. Han var måske i Sverige eller sådan noget.
 
 #### Forberedelse:
 * Ikke rigtigt noget.
