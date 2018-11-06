@@ -31,6 +31,8 @@
 * Man kan også indtaste navn når man starter spillet.
 * Derudover arvejdes der på at få ilden til at både vokse i lvl og sprede sig imellem rummene.
 * Vi er også så småt begyndt at dokumentere de forskellige klasser og sådan for at have noget til rapporten.
+* PIZZAAAAAAAA!!!!!
+* Vi fik indsat alle vores klasser i et klassediagram. Vi mangler dog lige at markere deres forbindelse.x
    
 # Fredag
 #### Lokation:
