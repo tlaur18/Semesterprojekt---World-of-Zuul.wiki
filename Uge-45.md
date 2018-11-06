@@ -22,6 +22,15 @@
 * Evt. skrive rapport.
 
 #### Logbog:
+* Vi startede med at snakke om hvordan spillet skulle bygges op - altså hvilke rum der skal sidde sammen, hvor der skal være ild, og hvor der skal være ting som kan samles op. Vi blev enige om et design og hvordan ildens kulle fungere og sådan.
+* TIlføjet en searchRoom()-metode som beskriver hvad rummet indeholder af Items. I forlængelse af det har vi også tilføjet en hel masse nye rum med en masse nye Items.
+* Udvidet Fire-klassen og implementeret den i Rooms, så hvert rum kan få hver sit Fire-objekt. Dette er godt, da Fire kan have forskellige levels.
+* Optimeret damage og sådan.
+* Man vinder nu når man kommer udenfor og spillet stopper
+* Vi kiggede på restart-funktionen, men kunne ikke lige få den til at virke.
+* Man kan også indtaste navn når man starter spillet.
+* Derudover arvejdes der på at få ilden til at både vokse i lvl og sprede sig imellem rummene.
+* Vi er også så småt begyndt at dokumentere de forskellige klasser og sådan for at have noget til rapporten.
    
 # Fredag
 #### Lokation:
