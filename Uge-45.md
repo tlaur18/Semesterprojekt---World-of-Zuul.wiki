@@ -19,6 +19,7 @@
 * Måske lige blive helt enige om hvordan spillet skal forløbe.
 * Implementere nye funktioner og ting i programmet.
 * DER ER INTET VEJLEDERMØDE I DAG PÅ GRUND AF AT LONE IKKE HAR TID. DET TAGES PÅ FREDAG.
+* Evt. skrive rapport.
 
 #### Logbog:
    
@@ -30,9 +31,6 @@
 * 8:15 - 12:00
 
 #### Til stede:
-* Alexander Nguyen
-* Morten Jensen (logbog)
-* Thomas Steenfeldt
 
 #### Forberedelse:
 
