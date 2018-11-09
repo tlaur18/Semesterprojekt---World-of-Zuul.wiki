@@ -9,7 +9,8 @@
 
 ## Referat:
 * Klassediagram
-  * Det ser da...
+  * "jamen det ser da..." 
+    * - Lone 2018 om vores klassediagram.
   * Stiplede: Afhængighed kommer ikek fra direkte forbindelse. 
   * Forbindelse: Vi har nogle member-variable (attributter). Den benytter sig direkte af det.
   * Stiplet: De kender til hinanden. F.eks. hvis man overfører ting gennem argumenter eller hvis der oprettes lokale instanser.
