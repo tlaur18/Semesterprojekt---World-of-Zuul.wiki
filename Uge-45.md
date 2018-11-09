@@ -53,5 +53,11 @@ Mathias Lilleskov er desværre bukket under for sygdommen og er ikke hos os i da
 * Ikke rigtigt noget.
 
 #### Dagsorden:
+* Kravsspecifikation
+* Vejledermøde (kl. 9:15)
+* Kigge på klassediagrammets relationer og sådan
+* Kode
+ * UseableItems
+ * Placér forhindringer
 
 #### Referat:
