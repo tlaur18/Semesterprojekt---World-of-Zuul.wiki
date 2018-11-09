@@ -50,6 +50,7 @@
 Mathias Lilleskov er desværre bukket under for sygdommen og er ikke hos os i dag.
 
 #### Forberedelse:
+* Ikke rigtigt noget.
 
 #### Dagsorden:
 
