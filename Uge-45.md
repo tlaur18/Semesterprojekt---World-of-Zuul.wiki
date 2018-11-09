@@ -47,6 +47,8 @@
 * Morten Jensen (Ordstyrer)
 * Thomas Steenfeldt (Referent)
 
+Mathias Lilleskov er desværre bukket under for sygdommen og er ikke hos os i dag.
+
 #### Forberedelse:
 
 #### Dagsorden:
