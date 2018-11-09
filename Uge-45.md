@@ -57,7 +57,7 @@ Mathias Lilleskov er desværre bukket under for sygdommen og er ikke hos os i da
 * Vejledermøde (kl. 9:15)
 * Kigge på klassediagrammets relationer og sådan
 * Kode
- * UseableItems
- * Placér forhindringer
+  * UseableItems
+  * Placér forhindringer
 
 #### Referat:
