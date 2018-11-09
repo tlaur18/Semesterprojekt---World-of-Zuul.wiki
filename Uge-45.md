@@ -42,6 +42,10 @@
 * 8:15 - 12:00
 
 #### Til stede:
+* Alexander Nguyen (Logbog)
+* Jacob Wowk
+* Morten Jensen (Ordstyrer)
+* Thomas Steenfeldt (Referent)
 
 #### Forberedelse:
 
