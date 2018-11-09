@@ -63,4 +63,4 @@ Mathias Lilleskov er desværre bukket under for sygdommen og er ikke hos os i da
 #### Referat:
 * Vi startede dagen ud med at finde frem til en dagsorden, da vi ikke havde fået lavet en dagsorden. Samtidig snakkede vi om mulige spørgsmål til vores vejleder til vejledermødet.
 * Vi prøvede at færdiggøre vores klassediagram ved at sætte relationer mellem dem.
-* 
+* Der bliver finpudset features i vores World of Zuul spil.
