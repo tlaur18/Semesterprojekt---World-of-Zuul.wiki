@@ -21,7 +21,7 @@
 * DER ER INTET VEJLEDERMØDE I DAG PÅ GRUND AF AT LONE IKKE HAR TID. DET TAGES PÅ FREDAG.
 * Evt. skrive rapport.
 
-#### Logbog:
+#### Referat:
 * Vi startede med at snakke om hvordan spillet skulle bygges op - altså hvilke rum der skal sidde sammen, hvor der skal være ild, og hvor der skal være ting som kan samles op. Vi blev enige om et design og hvordan ildens kulle fungere og sådan.
 * TIlføjet en searchRoom()-metode som beskriver hvad rummet indeholder af Items. I forlængelse af det har vi også tilføjet en hel masse nye rum med en masse nye Items.
 * Udvidet Fire-klassen og implementeret den i Rooms, så hvert rum kan få hver sit Fire-objekt. Dette er godt, da Fire kan have forskellige levels.
@@ -53,7 +53,7 @@ Mathias Lilleskov er desværre bukket under for sygdommen og er ikke hos os i da
 * Ikke rigtigt noget.
 
 #### Dagsorden:
-* Kravsspecifikation
+* Kravspecifikation
 * Vejledermøde (kl. 9:15)
 * Kigge på klassediagrammets relationer og sådan
 * Kode
@@ -61,3 +61,6 @@ Mathias Lilleskov er desværre bukket under for sygdommen og er ikke hos os i da
   * Placér forhindringer
 
 #### Referat:
+* Vi startede dagen ud med at finde frem til en dagsorden, da vi ikke havde fået lavet en dagsorden. Samtidig snakkede vi om mulige spørgsmål til vores vejleder til vejledermødet.
+* Vi prøvede at færdiggøre vores klassediagram ved at sætte relationer mellem dem.
+* 
