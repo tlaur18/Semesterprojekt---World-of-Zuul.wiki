@@ -77,7 +77,7 @@ Mathias Lilleskov var syg.
 
 #### Til stede:
 * Alexander Nguyen
-* Jabob Wowk
+* Jabob Wowk (Logbog)
 * Mathias Lilleskov
 * Morten Jensen
 * Thomas Steenfeldt
