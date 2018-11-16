@@ -62,13 +62,25 @@ Mathias Lilleskov var syg.
 * MIDTVEJSSEMINAR
 
 #### Referat:
+* Vi startede med at få ordnet en masse kode merget det hele, så vi havde et fungerende program.
+* Derudover tilføjede vi en Key-klasse som nu er i stand til at åbne låste døre.
+* Klassediagrammet blev lavet færdigt (med undtagelse af Key-klassen)
+* Så omkring klokken 12 begyndte vi at lave fremlæggelsen
+* Klokken 15 skulle vi til midtvejsseminar. Det gik bare super godt.
 
 # Fredag
 #### Lokation:
+* Ø27-507a-2
 
 #### Tidspunkt:
+* 8:15 - 12:00 (måske kun til 10:00, da holdet time starter der)
 
 #### Til stede:
+* Alexander Nguyen
+* Jabob Wowk
+* Mathias Lilleskov
+* Morten Jensen
+* Thomas Steenfeldt
 
 #### Forberedelse:
 
