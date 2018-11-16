@@ -87,6 +87,6 @@ Mathias Lilleskov var syg.
 
 #### Dagsorden:
 * Følge Mathias ajour mht. programmering og den løbende kode samt hvordan midtvejsseminar forløb
-* Få uddelegeret forskellige emner fra rapporten til gruppens medlemmer, så der kan blive skrevet på rapportten 
+* Få uddelegeret forskellige emner fra rapporten til gruppens medlemmer, så der kan blive skrevet på rapport
 
 #### Referat:
