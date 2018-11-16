@@ -83,8 +83,10 @@ Mathias Lilleskov var syg.
 * Thomas Steenfeldt
 
 #### Forberedelse:
+* Umiddelbart ikke nogen lektier til dette møde
 
 #### Dagsorden:
+* Følge Mathias ajour mht. programmering og den løbende kode samt hvordan midtvejsseminar forløb
+* Få uddelegeret forskellige emner fra rapporten til gruppens medlemmer, så der kan blive skrevet på rapportten 
 
 #### Referat:
-
