@@ -13,3 +13,4 @@ Referent: Alexander Nguyen
   * Parprogrammering
     * Flere contributers for hvert commit på Github Desktop
   * Skal problemformuleringen ændres?
+* Rapportskrivning - hvor vigtigt er det nu?
