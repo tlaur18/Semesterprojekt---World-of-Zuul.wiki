@@ -14,3 +14,4 @@ Referent: Alexander Nguyen
     * Flere contributers for hvert commit på Github Desktop
   * Skal problemformuleringen ændres?
 * Rapportskrivning - hvor vigtigt er det at fokusere på nu?
+* Evt.
