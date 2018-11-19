@@ -1,3 +1,6 @@
+OrdStyrer: Thomas Steenfeldt
+Referent: Alexander Nguyen
+
 ### Dagsorden:
 * Status
   * Hvordan vi vil håndtere GUI
