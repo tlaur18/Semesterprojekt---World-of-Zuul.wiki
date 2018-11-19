@@ -1,2 +1,8 @@
 ### Dagsorden:
 * Status
+  * Hvordan vi vil håndtere GUI
+* Ændringer fremadrettet
+  * Github insight som værktøj
+  * Parprogrammering
+    * Flere contributers for hvert commit på Github Desktop
+  * Skal problemformuleringen ændres?
