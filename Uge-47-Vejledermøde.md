@@ -1,1 +1,2 @@
 ### Dagsorden:
+* Status
