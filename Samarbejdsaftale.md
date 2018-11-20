@@ -15,7 +15,7 @@
 
 ### Gruppemøder
 * Tirsdag og fredag mødes vi. Eventuelt kan vi arrangere møder uden for skoletiden og arbejde hvis det bliver nødvendigt.
-* Hvis man kommer for sent: Hvis man ikke overholder de planlagte mødetider, skal der pålægges en form for straf medmindre årsagen kan begrundes godt. Dette kan være i form af kage eller bajer. Hvis man ved, at man kommer for sent, skal man skrive en besked til gruppen.
+* Hvis man kommer for sent: Hvis man ikke overholder de planlagte mødetider, skal der pålægges en form for straf medmindre årsagen kan begrundes godt eller hvis der bare er tale om et par minutter. Dette kan være i form af kage eller bajer. Hvis man ved, at man kommer for sent, skal man skrive en besked til gruppen. 
 * Hvis et gruppemedlem ikke møder op til et planlagt møde, skal man skrive en besked til gruppen før mødet starter. Her kan der pålægges en eventuel straf, hvis årsagen ikke er begrundet tilstrækkeligt. Hvis et gruppemedlem gentager et sådant fravær flere gange, tages der en snak med gruppemedlemmet for at finde en løsning. Hvis det ikke er muligt at komme til enighed, må vejlederen involveres. Det samme gælder hvis man ikke laver det aftalte arbejde.
 * Det bestræbes at minimere overflødige diskussioner, men de tillades stadig i små mængder for at gøre arbejdsdagene udholdelige.
 
@@ -46,7 +46,7 @@
 * Det forventes, at alle de, ifølge logbogen, aftalte deadlines overholdes. Er dette ikke muligt, skal det angives i logbogen hvorfor tidsgrænsen ikke er overholdt.
 
 ### Fælles versus individuelt arbejde - hvor meget? – hvornår?
-* Hver gang vi mødes på skolen, sætter vi os i samme lokale og arbejder fælles. Dette kan dog foregå på forskellige måder. Nogle gange kan vi arbejde sammen om en ting, og andre gange kan arbejdet deles op. Dog skal vi altid kunne have mulighed for kunne spørge hinanden til råds. 
+* Hver gang vi mødes på skolen, sætter vi alle os i samme lokale og arbejder fælles. Dette kan dog foregå på forskellige måder. Nogle gange kan vi arbejde sammen om en ting, og andre gange kan arbejdet deles op. Dog skal vi altid kunne have mulighed for kunne spørge hinanden til råds. 
 * Individuelt arbejde aftales fra gang til gang og laves hjemme.
 
 ### Arbejdsdeling i forhold til skriftligt arbejde?
@@ -60,6 +60,7 @@
 ### Kursusdeltagelse og opgaveløsning - individuelt eller fælles?
 * Med mindre andet aftales, deltager alle gruppens medlemmer til alle forelæsninger.
 * Så vidt muligt skrives kommentarer i koden for at gøre den så forståelig som mulig.
+* Det forventes, at hvert gruppemedlem har læst op og fået styr på de emner vi arbejder med.
 
 ### Deadlines
 * Uge 41: Postersession med præsentation af projektgrundlag
