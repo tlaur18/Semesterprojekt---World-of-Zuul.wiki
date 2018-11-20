@@ -41,4 +41,6 @@ Referent: Alexander Nguyen
    - Highscores implementeres i forhold til liv og steps
 
  * Ny tidsplan
-
+ * Vi har brugt dagen på at lære GUI at kende
+ - Vi har brugt Scene Builder til at lave vores Layout.
+ - Det er aftalt at vi bruger tiden hjemme til at kigge videre på GUI.
