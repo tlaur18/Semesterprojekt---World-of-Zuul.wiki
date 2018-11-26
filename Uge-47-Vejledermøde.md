@@ -2,6 +2,8 @@
 
 ### Dagsorden:
 
+#### VEJLEDERMØDE AFLYST PGA LONES SYGDOM!
+
 OrdStyrer: Thomas Steenfeldt
 
 Referent: Alexander Nguyen
