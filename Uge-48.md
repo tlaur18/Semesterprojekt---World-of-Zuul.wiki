@@ -26,5 +26,12 @@
 * Gjorde så man kunne samle dem op og bruge dem og sådan
 * Her tog vi hjem til Morten og arbejdede videre senere på dagen 
 
+# Torsdag
+* Vi arbejde til klokken 12 ca.
+* Arbejdede på hver vores feature
+  * Print with pacing
+  * Baggrundsbilleder
+  * Playernavn
+
 # Fredag
 * Vi blev enige om, at det ikke var nødvendigt at mødes Fredag.
