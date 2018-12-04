@@ -29,6 +29,10 @@ Morten Jensen skulle til begravelse.
 
 #### Referat:
 * Vi brugte lige ventetiden på Jacob til at merge de features vi lavede sidste gang.
+* Så gennemgik vi lige vejledermødereferatet fra sidste uge.
+* Vi lavede derefter et udkast til en handlingsplan som kan fremvises til vejledermødet.
+* Derefter gennemgik vi lige koden med Jacob, så han har helt styr på hvad der lige sker.
+*
 
 # Fredag
 #### Lokation:
