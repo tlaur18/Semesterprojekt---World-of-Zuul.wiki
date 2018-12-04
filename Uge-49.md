@@ -28,6 +28,7 @@ Morten Jensen skulle til begravelse.
 * Videreudvikling og afslutning.
 
 #### Referat:
+* Vi brugte lige ventetiden på Jacob til at merge de features vi lavede sidste gang.
 
 # Fredag
 #### Lokation:
