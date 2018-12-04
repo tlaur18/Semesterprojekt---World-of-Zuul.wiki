@@ -51,7 +51,7 @@ Referent: Alexander Nguyen
   * Funktionelle krav
     * Talesprog-agtigt, puha Thomas.
   * "Til vores projekt har vi defineret følgende funktionelle krav:"
-    * Uakademisk, talesprog og unødvendigt test, da læseren allerede ved at det er gruppen i projektet der har defineret følgende.
+    * Uakademisk, talesprog og unødvendige gentagelser, da læseren allerede ved at det er gruppen i projektet der har defineret følgende.
 * Lone holder ferie uge 50
   * Vejledermøde foregår d. 4 december og d. 18 december
   * Rapport skal helst være klar om morgenen d. 17 december
