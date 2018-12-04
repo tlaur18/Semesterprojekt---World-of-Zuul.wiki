@@ -15,30 +15,16 @@
 
 #### Dagsorden:
 * Implementering af koden fra CLI til GUI
+
 #### Logbog:
 * Implementering af CLI kode til GUI
 * Det nye Layout er lagt ind, så vores GUI kan køres med nuværende kode. 
 * Vejledermøde
 
+# Onsdag
+* Vi arbejdede videre med Items i spillet
+* Gjorde så man kunne samle dem op og bruge dem og sådan
+* Her tog vi hjem til Morten og arbejdede videre senere på dagen 
+
 # Fredag
-#### Lokation:
-* Ø27-507a-2
-
-#### Tidspunkt:
-* ??:?? - ??:??
-
-#### Til stede:
-* Alexander Nguyen 
-* Jacob Wowk
-* Morten Jensen 
-* Thomas Steenfeldt 
-
-
-
-#### Forberedelse:
-* Ikke rigtigt noget.
-
-#### Dagsorden:
-
-
-#### Referat:
+* Vi blev enige om, at det ikke var nødvendigt at mødes Fredag.
