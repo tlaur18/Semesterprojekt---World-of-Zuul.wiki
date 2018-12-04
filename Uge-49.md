@@ -32,7 +32,12 @@ Morten Jensen skulle til begravelse.
 * Så gennemgik vi lige vejledermødereferatet fra sidste uge.
 * Vi lavede derefter et udkast til en handlingsplan som kan fremvises til vejledermødet.
 * Derefter gennemgik vi lige koden med Jacob, så han har helt styr på hvad der lige sker.
-*
+* Vi gik så i gang med at tilføje lidt mere til spillet.
+  * Gik i gang med at få ilden til at tegnes i rummene.
+  * Gik i gang med at ændre spandens billede baseret på dens "status".
+* 12:00 - 13:00 møde om projekteksamen. Powerpointen kan findes på BB.
+* Vejledermøde.
+* Udviklede videre på de ting vi lavede tidligere. Blev færdig med den der spand-ting.
 
 # Fredag
 #### Lokation:
