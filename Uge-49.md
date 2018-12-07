@@ -41,14 +41,23 @@ Morten Jensen skulle til begravelse.
 
 # Fredag
 #### Lokation:
+* Ø27-507a-2
 
 #### Tidspunkt:
+* 8:30 - 12:00
 
 #### Til stede:
+* Alexander Nguyen (Logbog)
+* Thomas Steenfeldt
+* Jacob Wowk
+* Morten Jensen
 
 #### Forberedelse:
+* Nada
 
 #### Dagsorden:
+* Arbejde videre på vigtige features til spillet.
 
 #### Referat:
+* Thomas mangler at komme med kage. Alle er skuffet. Vi overvejer at udvise ham fra gruppen.
 
