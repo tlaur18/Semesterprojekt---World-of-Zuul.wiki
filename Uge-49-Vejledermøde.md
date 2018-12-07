@@ -11,6 +11,7 @@ Referent: Jacob Wowk
 - Vi skal have en plan for hvad der skal laves og hvor vi er. 
 - Vi skal vurdere om vi skal prioritere features i vores trello.
 - Husk at skrive om de forskellige værktøjer vi bruger til projektet. 
+  - Grunden til at vi bruger javafx i stedet for FXML eller omvendt. Eller begge sammen.
 - Fix placering af rummene med dørene og diverse ting. 
 - Kunne være genialt at kunne skifte sprog, da vi har skrevet i rapporten at den skal kunne bruges af Falck. 
 - Vi skal måske overveje at kigge på lokalisation, hvis vi rigtig gerne vil flotte os. Lad programmet vælge sproget.
