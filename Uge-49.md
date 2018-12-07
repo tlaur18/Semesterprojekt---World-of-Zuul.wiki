@@ -59,5 +59,8 @@ Morten Jensen skulle til begravelse.
 * Arbejde videre på vigtige features til spillet.
 
 #### Referat:
-* Thomas mangler at komme med kage. Alle er skuffet. Vi overvejer at udvise ham fra gruppen.
+* Ild kan blive visualiseret i rummene nu, men der er stadig små fejl.
+* Det er muligt at se vores karakter død.
+* Health bar og step counter er blevet tilføjet til GUI og fungerer perfekt.
+* Morten arbejder på highscore.
 
