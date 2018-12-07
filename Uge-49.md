@@ -6,9 +6,9 @@
 * 8:30 - 16:00
 
 #### Til stede:
-* Alexander Nguyen
-* Jacob Wowk (Forsiknket)
-* Thomas Steenfeldt
+* Alexander Nguyen (Ordstyrer)
+* Jacob Wowk (Referent) (Forsiknket)
+* Thomas Steenfeldt (Logbog)
 
 Morten Jensen skulle til begravelse.
 
