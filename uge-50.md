@@ -38,9 +38,22 @@ Jacob Wowk starter med at arbejde hjemmefra og kommer nok senere.
 * Ikke rigtigt noget.
 
 #### Dagsorden:
+* Lave pointsystem.
+  * Point for dine handlinger og skridt
+* Tilføje røg til nogle rum.
+  * Skal fungere mere eller mindre som ild
+  * Skader fra 0-10 liv (lvl 0 til lvl 2)
+  * Kan ikke slukkes.
+  * Skaber fylde i spillet og begrænser spillerens frihed til sidst.
+* Lave om på brandslukningsudstyrets virkemåde
+  * Skal afhænge af level.
+* Bedre nedvigation mellem hovedmenu og spil og highscores og sådan.
 
 #### Referat:
-
+* Thomas startede med at arbejde på brandslukningsudstyret.
+  *  Blev færdig efter et par timer ca.
+* Alexander gik i gang med at lave startmenuen.
+  * Lavet med endnu et fxml-dokument. Igennem dette dokument loades main.fxml så hvis der trykkes på 'Start'-knappen.d
 
 # Torsdag
 #### Lokation:
