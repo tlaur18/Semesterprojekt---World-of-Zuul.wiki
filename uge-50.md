@@ -39,6 +39,7 @@
   * Skaber fylde i spillet og begrænser spillerens frihed til sidst.
 * Lave om på brandslukningsudstyrets virkemåde
   * Skal afhænge af level.
+* Bedre nedvigation mellem hovedmenu og spil og highscores og sådan.
 
 #### Referat:
 
