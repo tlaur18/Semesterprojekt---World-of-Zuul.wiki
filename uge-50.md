@@ -22,12 +22,20 @@
 
 # Onsdag
 #### Lokation:
+* Ø28-507a-2 (Indtil videre i hvert fald)
 
 #### Tidspunkt:
+* 08:00 - 16-ish
 
 #### Til stede:
+* Alexander Nguyen
+* Morten Jensen (Kom omkring 11 da blodet skulle pumpes ud af kroppen)
+* Thomas Steenfeldt
+
+Jacob Wowk starter med at arbejde hjemmefra og kommer nok senere.
 
 #### Forberedelse:
+* Ikke rigtigt noget.
 
 #### Dagsorden:
 
