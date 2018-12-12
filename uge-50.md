@@ -11,35 +11,25 @@
 #### Dagsorden:
 
 #### Referat:
-* afasf
+- fix spillet så alle pop-up vinduer kommer i det primære vindue. inputName, you won, you lost og highscores.
+- highscore funktionen kan ikke læse to ord i navnet, så vi skal enden lave vores input navn om til kun at måtte smide et ord ind eller lave vores highscore om til at kunne læse flere ord. 
+- vi skal kigge på vores exceptions samt den nye highscore exception.
+- man kan se score løbende i spillet. 
+- score i stedet for step counter ? 
+- flere scores i forhold til hvilke objekter man bruger og hvad man får med sig ud. 
+- hvis vi får tid kunne vi skal måske kigge op at spillet skal kunne aflæse computerens sprog så den matcher spillet.
+-
 
 # Onsdag
 #### Lokation:
-* Det ser vi lige på.
 
 #### Tidspunkt:
-* 08:00 - 16-ish.
 
 #### Til stede:
-* Alexander Nguyen
-* Jacob Wowk (Sov over sig)
-* Morten Jensen (Møder senere)
-* Thomas Steenfeldt
 
 #### Forberedelse:
-* Ikke rigtigt noget.
 
 #### Dagsorden:
-* Lave pointsystem.
-  * Point for dine handlinger og skridt
-* Tilføje røg til nogle rum.
-  * Skal fungere mere eller mindre som ild
-  * Skader fra 0-10 liv (lvl 0 til lvl 2)
-  * Kan ikke slukkes.
-  * Skaber fylde i spillet og begrænser spillerens frihed til sidst.
-* Lave om på brandslukningsudstyrets virkemåde
-  * Skal afhænge af level.
-* Bedre nedvigation mellem hovedmenu og spil og highscores og sådan.
 
 #### Referat:
 
