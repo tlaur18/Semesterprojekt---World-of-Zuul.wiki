@@ -30,6 +30,7 @@ Referent: Morten Krogh Jensen.
   - Hvordan skal vi omtale javaFX og FXML?
      - Indgår de ikke i hinanden
   - Redaktionelt. Hvad er det her for et punkt?
+  - Brugervejledning: Skal den indeholde en guide til hvordan spillet vindes?
 - Overfladisk gennemgang af rapport og noter for evt. spørgsmål.
   - Foreslag til indhold i rapporten.
 
