@@ -6,10 +6,10 @@ Du bedes have læst følgende dele af det tilsendte dokument inden vejledermøde
 
 - Hoveddel: Krav (side 15-17)
   - Vi har her skrevet en fuldkommen liste af krav for 1. iteration og en fuldkommen liste af krav for 2. iteration. Vi er ikke sikre på om dette er optimalt, da mange krav gentages. Dog skaber det overblik.
-- Hoveddel: Design (Side 18 og 20)
+- Hoveddel: Design (Side 18-20)
   - Her har vi skrevet en delindledning og -konklusion (markeret med gult). Vi ønsker feedback på om de opfylder kravene til delindledninger og -konklusioner.
 
-Hvis du har tid og lyst, kunne det være dejligt, hvis du gennemlæste alle afsnittene i hoveddelen af det tilsendte dokument. Dog er der ret meget, så vi er ikke helt sikre på, om vi kan kræve det af dig. 
+Hvis du har tid og lyst, kunne det være dejligt, hvis du gennemlæste alle afsnittene i hoveddelen af det tilsendte dokument. Dog er der ret meget, så vi er ikke helt sikre på, om vi kan kræve det af dig.
 
 ### Dagsorden 
 
