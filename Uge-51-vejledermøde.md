@@ -29,6 +29,7 @@ Referent: Morten Krogh Jensen.
   - Feedback på delindledning og -konklusion
   - Hvordan skal vi omtale javaFX og FXML?
      - Indgår de ikke i hinanden
+  - Redaktionelt. Hvad er det her for et punkt?
 - Overfladisk gennemgang af rapport og noter for evt. spørgsmål.
   - Foreslag til indhold i rapporten.
 
