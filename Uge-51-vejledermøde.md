@@ -1,7 +1,6 @@
 ### Vejlederforberedelse
 
-Link til tilsendt dokument:
-
+Link til tilsendt dokument: https://syddanskuni-my.sharepoint.com/:b:/g/personal/tlaur18_student_sdu_dk/EU7FwuQuSM1BoqRO5Ii0IVAB1oqFfUQc3BcRASuU0Sg3RQ?e=bYWR1O
 
 Du bedes have læst følgende dele af det tilsendte dokument inden vejledermødet starter:
 
