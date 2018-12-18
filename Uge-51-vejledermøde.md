@@ -32,6 +32,7 @@ Referent: Morten Krogh Jensen.
   - Redaktionelt. Hvad er det her for et punkt?
   - Brugervejledning: Skal den indeholde en guide til hvordan spillet vindes?
   - Procesrapport: Handler om gruppen overordnet eller individuelle medlemmer? Eller begge?
+  - Tidsplan. Er den god?
 - Overfladisk gennemgang af rapport og noter for evt. spørgsmål.
   - Foreslag til indhold i rapporten.
 
