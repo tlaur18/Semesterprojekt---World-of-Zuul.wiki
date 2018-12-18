@@ -31,6 +31,7 @@ Referent: Morten Krogh Jensen.
      - Indgår de ikke i hinanden
   - Redaktionelt. Hvad er det her for et punkt?
   - Brugervejledning: Skal den indeholde en guide til hvordan spillet vindes?
+  - Procesrapport: Handler om gruppen overordnet eller individuelle medlemmer? Eller begge?
 - Overfladisk gennemgang af rapport og noter for evt. spørgsmål.
   - Foreslag til indhold i rapporten.
 
