@@ -37,7 +37,7 @@
 * Ikke rigtigt noget.
 
 #### Dagsorden:
-* Implementering af koden fra CLI til GUI
+* Viderearbejde med GUI
 
 #### Logbog:
 * Vi arbejdede videre med Items i spillet
@@ -61,7 +61,7 @@
 * Ikke rigtigt noget.
 
 #### Dagsorden:
-* Implementering af koden fra CLI til GUI
+* Viderearbejde med GUI
 
 #### Logbog:
 * Vi arbejde til klokken 12 ca.
@@ -87,7 +87,7 @@
 * Ikke rigtigt noget.
 
 #### Dagsorden:
-* Implementering af koden fra CLI til GUI
+* Viderearbejde med GUI
 
 #### Logbog:
 * Vi blev enige om, at det ikke var nødvendigt at mødes Fredag.
