@@ -1,3 +1,22 @@
+# Mandag
+#### Lokation:
+- Ø28-507a-2
+
+#### Tidspunkt:
+- 8:30 - 16:00
+
+#### Til stede:
+- Alexander Nguyen
+- Thomas Steenfeldt Laursen
+- Morten Jensen
+- Jacob Wowk
+
+#### Forberedelse:
+
+#### Dagsorden:
+
+#### Referat:
+
 # Tirsdag
 #### Lokation:
 
