@@ -1,4 +1,23 @@
-#### Referat
+# Tirsdag
+#### Lokation:
+* Ø27-507a-2
+
+#### Tidspunkt:
+* 8:30 til 15:00
+
+#### Til stede:
+* Alexander Nguyen (Logbog)
+* Morten Jensen 
+* Thomas Steenfeldt
+* Jacob Wowk
+
+#### Forberedelse:
+* Ikke rigtigt noget.
+
+#### Dagsorden:
+* Implementering af koden fra CLI til GUI
+
+# Referat
 * Dagens emner:
  * Gennemgang af samarbejdsaftale og problemformulering
   - Vi giver den en skalde i forhold til 2.Iteration.
@@ -7,7 +26,7 @@
   - Vi skal i 2.iteration være bedre til at skrive CO-contributors på, når vi submitter kode. 
   - Vi skal bruge 
  * Procesforbedringer og - ændringer
- * Gennemggang af vores evner inden for GUI
+ * Gennemgang af vores evner inden for GUI
  * Kravspecifikation
  * Nye funktionaliteter / ændring af spillets Koncept
    - Vi skal have spillet til at gemme i en seperat fil
