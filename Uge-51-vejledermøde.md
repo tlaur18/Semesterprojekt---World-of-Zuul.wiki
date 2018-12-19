@@ -45,10 +45,10 @@ Referent: Morten Krogh Jensen.
 * Kravspecifikation kunne være fælles for 1.iteration og 2.iteration, men med visning af forskellen på de 2 iterationer.
 * Tydeligere kravspecifikation, så man strukturerer både prioritering, uddybning af kravet(detaljer), iteration, kilde.
 * Moscow
--	MUST – skal være med
--	SHOULD – bør være med
--	COULD – Nice to have krav
--	WOULD / WONT – Gemmes til senere
+  * MUST – skal være med
+  * SHOULD – bør være med
+  * COULD – Nice to have krav
+  * WOULD / WONT – Gemmes til senere
 * Rapporten tælles i Sideantal, ikke ord/tegn
 * Nogle af delene af rapporten skal kortes af, så de bliver mere konkrete og ikke prosa.
 * Indledningen er en omskrivning af Projektgrundlaget.
