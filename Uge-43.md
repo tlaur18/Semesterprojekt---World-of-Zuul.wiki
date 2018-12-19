@@ -35,15 +35,5 @@
 * Rette på det færdiggjorte projektgrundlag med feedback.
 
 # Fredag
-#### Lokation:
-
-#### Tidspunkt:
-
-#### Til stede:
-
-#### Forberedelse:
-
-#### Dagsorden:
-
-#### Referat:
+Gruppen blev enige om at ikke at møde denne dag.
 
