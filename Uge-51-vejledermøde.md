@@ -38,3 +38,29 @@ Referent: Morten Krogh Jensen.
 
 
 ### Referat
+* Rapporten må gerne indeles i en 1. og 2.iteration
+* Såfrem vi deler rapporten op i 1. og 2.iteration behøver vi ikke skrive den gamle del af rapporten om.
+* Vi bør dokumentere vores overgang mellem 1. og 2.iteration da vi, grundet vores opbygning i 1. iteration havde forholdvis nemt ved at lagdele koden og bygge 2.iteration på.
+* Det velstruktureret domænelag, dækkede næsten som en lagdelt arkitektur.
+* Kravspecifikation kunne være fælles for 1.iteration og 2.iteration, men med visning af forskellen på de 2 iterationer.
+* Tydeligere kravspecifikation, så man strukturerer både prioritering, uddybning af kravet(detaljer), iteration, kilde.
+* Moscow
+-	MUST – skal være med
+-	SHOULD – bør være med
+-	COULD – Nice to have krav
+-	WOULD / WONT – Gemmes til senere
+* Rapporten tælles i Sideantal, ikke ord/tegn
+* Nogle af delene af rapporten skal kortes af, så de bliver mere konkrete og ikke prosa.
+* Indledningen er en omskrivning af Projektgrundlaget.
+* Rapporten skal strukturere så ikke læseren selv skal sætte "overskrifter" på emnerne. Vi skal have en ensartet struktur igennem rapporten.
+* Såfremt ordene er fagsprog må de gerne nævnes på engelsk. If-statement er ok, ”Win-condition” er på grænsen.
+* I rapporten starte med det vigtigste først i en afsnit.
+* Vi bør bruge flere overskrifter(Dette var vi i forvejen i gang med).
+* Vi holder os fra numre på under-under overskrifter.
+* Vi skal skelne mellem JavaFX og FXML, og forklare disses fordele og ulemper.
+* Det skal beskrives hvordan hvert afsnit er fordelt med ansvar og videre beskrivelse af skriveprocessen.
+* Værktøjer skrives under implementering.
+* Generelle værktøjer som planlægningsværktøjer (trello) skrives under metoder.
+* Hver medlem skal have hvert sit afsnit i processrapporten.
+* Tidsplanen skal afspejle problemformuleringen. problemerne i problemformuleringen er "opgaver" der skal løses som derefter skrives til tidsplanen.
+* Det er fint med et skema over det faktiske forløb over projektet i forhold til hvad vi forventede.
