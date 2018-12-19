@@ -30,8 +30,8 @@
 
 #### Til stede:
 * Alexander Nguyen
-* Morten Jensen (Logbog)
-* Thomas Steenfeldt 
+* Morten Jensen
+* Thomas Steenfeldt (Logbog)
 
 #### Forberedelse:
 * Ikke rigtigt noget.
@@ -53,8 +53,8 @@
 * 8:30 til 15:00
 
 #### Til stede:
-* Alexander Nguyen
-* Morten Jensen (Logbog)
+* Alexander Nguyen (Logbog)
+* Morten Jensen
 * Thomas Steenfeldt 
 
 #### Forberedelse:
@@ -79,8 +79,9 @@
 
 #### Til stede:
 * Alexander Nguyen
-* Morten Jensen (Logbog)
+* Morten Jensen
 * Thomas Steenfeldt 
+* Jacob Wowk (Logbog)
 
 #### Forberedelse:
 * Ikke rigtigt noget.
