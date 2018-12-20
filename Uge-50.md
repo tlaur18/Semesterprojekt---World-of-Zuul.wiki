@@ -14,16 +14,23 @@
 #### Forberedelse:
 
 #### Dagsorden:
+- Kodning af GUI
 
 #### Referat:
+- Gruppen arbejder videre på den grafiske brugergrænseflade
 
 # Tirsdag
 #### Lokation:
+- Ø28-507a-2
 
 #### Tidspunkt:
+- 8:30 - 20:00
 
 #### Til stede:
-
+- Alexander Nguyen
+- Thomas Steenfeldt
+- Morten Jensen
+- Jacob Wowk
 
 #### Forberedelse:
 
@@ -72,31 +79,61 @@ Jacob Wowk starter med at arbejde hjemmefra og kommer nok senere.
 * Thomas startede med at arbejde på brandslukningsudstyret.
   *  Blev færdig efter et par timer ca.
 * Alexander gik i gang med at lave startmenuen.
-  * Lavet med endnu et fxml-dokument. Igennem dette dokument loades main.fxml så hvis der trykkes på 'Start'-knappen.d
+  * Lavet med endnu et fxml-dokument. Igennem dette dokument loades main.fxml så hvis der trykkes på 'Start'-knappen.
+  * Tilføjede røg i spillet.
 
 # Torsdag
 #### Lokation:
+- Ø28-507a-2
 
 #### Tidspunkt:
+- 8:30 - 16:00
 
 #### Til stede:
+- Alexander Nguyen
+- Thomas Steenfeldt
+- Morten Jensen
+- Jacob Wowk
 
 #### Forberedelse:
 
 #### Dagsorden:
+- Viderearbejde af GUI.
 
 #### Referat:
+- Begyndte på at skrive kommentarer til koden.
+- Fjernede unødvendige koder.
+- Formel for beregning af score.
+- Tilføjede brandmand NPC.
+- Rettede baggrundsbilleder af rummene.
+- Gav items et fast placering i rummene.
+- Fixede fejl som billeder af items, ild og røg, så de ikke dækker knapperne.
+
 
 # Fredag
 #### Lokation:
+- Ø28-507a-2
 
 #### Tidspunkt:
+- 8:30 - 12:00
 
 #### Til stede:
+- Alexander Nguyen
+- Thomas Steenfeldt
+- Morten Jensen
+- Jacob Wowk
 
 #### Forberedelse:
 
 #### Dagsorden:
+- Færdiggøre spillet.
 
 #### Referat:
+- Færdiggøre rettelse af baggrund af rummene.
+- Tilføjet kommentarer til koden.
+- Gennemgå alle kommentarer og rette kommentarerne.
+- Fix stavefejl i spillet.
+- Færdiggjorde spillet og afleverede.
+
+
 
