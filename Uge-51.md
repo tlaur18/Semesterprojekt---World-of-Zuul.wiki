@@ -72,7 +72,7 @@
 - Hjemme hos Thomas Steenfeldt
 
 #### Tidspunkt:
-- 10:30 - *ukendt*
+- 10:30 - 20:00
 
 #### Til stede:
 - Alexander Nguyen
@@ -88,18 +88,28 @@
 - Muligvis prøve at færdiggøre rapporten.
 
 #### Referat:
-- 
+- Færdiggørelse af alle punkter i rapporten.
+- Gennemgik rapporten for fejl.
 
 # Fredag
 #### Lokation:
+- Alexander Nguyen
 
 #### Tidspunkt:
+- 8:30 - 12:00
 
 #### Til stede:
+- Alexander Nguyen
+- Thomas Steenfeldt
+- Morten Jensen
+- Jacob Wowk
 
 #### Forberedelse:
+- Læse rapporten igennem
 
 #### Dagsorden:
+- Gennemlæse rapport og rette på fejl.
 
 #### Referat:
+- Vi gennemlæste rapporten og rettede på de fejl vi fandt.
 
