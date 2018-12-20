@@ -3,7 +3,7 @@
 * Ø32-600a-2
 
 #### Tidspunkt:
-* 8:00 - *ukendt*
+* 8:00 - 12:30
 
 #### Til stede:
 * Alexander Nguyen
@@ -24,16 +24,71 @@
 
 # Tirsdag
 #### Lokation:
+- Ø27-507a-2
 
 #### Tidspunkt:
+- 8:30 - 15:00
 
 #### Til stede:
+- Alexander Nguyen
+- Thomas Steenfeldt
+- Morten Jensen
+- Jacob Wowk
 
 #### Forberedelse:
+* Vi havde givet hinanden lektier for. Nogle blev skrevet ind i dokumentet 'Rapportnoter.docx' på Onedrive.
 
 #### Dagsorden:
+- Arbejde videre på rapporten og gennemgå de lektier vi har givet hinanden for.
 
 #### Referat:
+- Kiggede rapporten igennem for at finde ud af hvad der skal skrives om.
+- Arbejdede videre på rapporten.
+
+# Onsdag
+#### Lokation:
+- Hjemme hos Morten Jensen
+
+#### Tidspunkt:
+- 10:30 - 23:00
+
+#### Til stede:
+- Alexander Nguyen
+- Thomas Steenfeldt
+- Morten Jensen
+- Jacob Wowk
+
+#### Forberedelse:
+* Vi havde givet hinanden lektier for. Nogle blev skrevet ind i dokumentet 'Rapportnoter.docx' på Onedrive.
+
+#### Dagsorden:
+- Arbejde videre på rapporten.
+
+#### Referat:
+- Arbejdede videre på rapporten.
+
+# Torsdag
+#### Lokation:
+- Hjemme hos Thomas Steenfeldt
+
+#### Tidspunkt:
+- 10:30 - *ukendt*
+
+#### Til stede:
+- Alexander Nguyen
+- Thomas Steenfeldt
+- Morten Jensen
+- Jacob Wowk
+
+#### Forberedelse:
+- Intet
+
+#### Dagsorden:
+- Arbejde videre på rapporten.
+- Muligvis prøve at færdiggøre rapporten.
+
+#### Referat:
+- 
 
 # Fredag
 #### Lokation:
